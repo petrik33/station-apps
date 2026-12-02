@@ -1,0 +1,41 @@
+@import '@station/tokens/tokens.css';
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+}
+
+body {
+	background: var(--st-bg);
+	color: var(--st-fg);
+	font-family: var(--st-font-ui);
+	font-size: var(--st-t-body-size);
+	line-height: var(--st-t-body-line);
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+::selection {
+	background: var(--st-accent);
+	color: var(--st-accent-ink);
+}
+
+:focus-visible {
+	outline: 2px solid var(--st-accent);
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+		animation: none !important;
+	}
+}

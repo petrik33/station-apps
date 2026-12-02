@@ -1,0 +1,15 @@
+{
+  "name": "station",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.0.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "pnpm --filter @station/radio dev",
+    "build": "pnpm --filter @station/radio build",
+    "preview": "pnpm --filter @station/radio preview",
+    "test": "pnpm -r --if-present test",
+    "check": "pnpm -r --if-present check",
+    "tokens": "pnpm --filter @station/tokens build"
+  }
+}

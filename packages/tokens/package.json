@@ -1,0 +1,17 @@
+{
+  "name": "@station/tokens",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/tokens.ts",
+    "./tokens.css": "./tokens.css"
+  },
+  "files": ["tokens.css", "src"],
+  "scripts": {
+    "build": "node src/build.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0"
+  }
+}
